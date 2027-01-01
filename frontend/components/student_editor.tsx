@@ -1,13 +1,13 @@
 "use client";
 
 import "@blocknote/core/fonts/inter.css";
+import { useCreateBlockNote } from "@blocknote/react";
 import {
   BlockNoteView,
-  useCreateBlockNote,
   darkDefaultTheme,
   lightDefaultTheme,
-} from "@blocknote/react";
-import "@blocknote/react/style.css";
+} from "@blocknote/mantine";
+import "@blocknote/mantine/style.css";
 import { useEffect, useState } from "react";
 import { Block, BlockNoteEditor } from "@blocknote/core";
 import { useEditor } from "@tiptap/react";
